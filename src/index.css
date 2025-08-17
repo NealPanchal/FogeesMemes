@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles to adjust spacing */
+.text-lg.text-orange-400 {
+    margin-bottom: 0; /* Removed extra space */
+}
